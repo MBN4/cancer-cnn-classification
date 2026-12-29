@@ -24,6 +24,24 @@ A complete deep-learning assignment notebook that trains a Convolutional Neural 
 
 **Dataset split:** 70% training / 20% testing / 10% validation (stratified, seed = 42).
 
+## Results (from the executed Colab run on a T4 GPU)
+
+| Metric | Value |
+|---|---|
+| Training accuracy (last epoch) | 99.20% |
+| Best validation accuracy (10% split) | 99.20% |
+| Test accuracy (20% split) | **99.60%** |
+| Test loss | 0.0109 |
+| 10 sample test images | 10 / 10 correct |
+| Model save & reload | predictions identical (max prob. difference 0.0) |
+| Model size | 3.19 MB |
+
+The executed notebook (with all plots and outputs) is committed as `cancer_cnn_classification.ipynb`.
+
+![Confusion matrix](results/step6_confusion_matrix.png)
+
+![Training accuracy and loss](results/step7_training_accuracy_loss.png)
+
 ## How to run
 
 ### Google Colab (recommended)
@@ -83,4 +101,4 @@ flowchart TD
 - `cancer_cnn_classification.ipynb` — main notebook (Colab & Kaggle compatible)
 - `requirements.txt` — Python dependencies
 - `results/` — generated plots, reports and CSV/JSON outputs
-- `models/` — saved Keras model and class label mapping
+- `models/` — saved Keras model and class label mapping (created when you run the notebook; not committed)

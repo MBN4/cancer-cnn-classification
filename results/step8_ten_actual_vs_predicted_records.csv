@@ -1,0 +1,11 @@
+Record,File,Actual Cancer Class,Predicted Cancer Class,Confidence (%),Correct
+1,lungaca818.jpeg,lung_aca,lung_aca,100.0,Yes
+2,colonn445.jpeg,colon_n,colon_n,100.0,Yes
+3,colonn2038.jpeg,colon_n,colon_n,99.97,Yes
+4,lungn4290.jpeg,lung_n,lung_n,100.0,Yes
+5,lungn3496.jpeg,lung_n,lung_n,100.0,Yes
+6,lungaca4976.jpeg,lung_aca,lung_aca,100.0,Yes
+7,lungaca3054.jpeg,lung_aca,lung_aca,99.73,Yes
+8,lungscc4242.jpeg,lung_scc,lung_scc,99.79,Yes
+9,lungaca1488.jpeg,lung_aca,lung_aca,99.86,Yes
+10,lungn4794.jpeg,lung_n,lung_n,99.92,Yes

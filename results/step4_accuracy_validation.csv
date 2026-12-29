@@ -1,0 +1,9 @@
+Metric,Value
+Training Accuracy (last epoch),0.9920 (99.20%)
+Training Loss (last epoch),0.0224
+Best Validation Accuracy,0.9920 (99.20%)
+Best Validation Loss,0.0176
+Best Epoch (by validation accuracy),10
+Test Accuracy,0.9960 (99.60%)
+Test Loss,0.0109
+Test Error (1 - accuracy),0.0040 (0.40%)

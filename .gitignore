@@ -1,3 +1,5 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+models/
+cancer_cnn_outputs.zip

@@ -1,0 +1,8 @@
+{
+  "model_path": "models/cancer_cnn_final.keras",
+  "model_size_mb": 3.19,
+  "original_test_accuracy": 0.996,
+  "reloaded_test_accuracy": 0.996,
+  "identical_predictions": true,
+  "max_probability_difference": 0.0
+}
